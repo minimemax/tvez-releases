@@ -4,15 +4,15 @@ This repository hosts signed TVEZ APK releases and the metadata used by the in-a
 
 ## Latest release
 
-**TVEZ 1.5.1-tv (Hermon)**
+**TVEZ 1.5.2-tv (Hermon)**
 
-Version code: 51
+Version code: 52
 
-- [Download the installation APK](https://github.com/minimemax/tvez-releases/releases/download/v1.5.1-tv/TVEZ-v1.5.1-tv-Hermon.apk)
-- [What's new](https://github.com/minimemax/tvez-releases/releases/tag/v1.5.1-tv)
+- [Download the installation APK](https://github.com/minimemax/tvez-releases/releases/download/v1.5.2-tv/TVEZ-v1.5.2-tv-Hermon.apk)
+- [What's new](https://github.com/minimemax/tvez-releases/releases/tag/v1.5.2-tv)
 - [Installation guide in Hebrew](https://github.com/minimemax/tvez-releases/blob/main/docs/TVEZ-vX.X.XX-tv-installation-guide-he.md)
 
-SHA-256: BA1C8490621C72EC2669C5131551EC55E2629E0EFD10815E0CD559E250F5C69C
+SHA-256: 40373A166A957604B1BB0255C87E418D01BD90C0B0C0838B48A1FBC943E1BF3C
 
 Compare the APK's SHA-256 with the checksum above before installing. Android requires your approval to install an APK from outside its app store, and TVEZ does not silently install updates.
 
