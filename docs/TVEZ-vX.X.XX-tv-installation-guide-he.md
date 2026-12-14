@@ -1,6 +1,6 @@
 # התקנת TVEZ
 
-קובץ ההתקנה הוא **TVEZ-v1.9.0-tv-Hermon.apk**
+[הורדת TVEZ-v1.9.1-tv-Hermon.apk](https://github.com/minimemax/tvez-releases/releases/download/v1.9.1-tv/TVEZ-v1.9.1-tv-Hermon.apk)
 
 המדריך מתאים למכשירי Android TV, לטלפונים ולטאבלטים עם Android.
 
